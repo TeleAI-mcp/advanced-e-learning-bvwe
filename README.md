@@ -1,2 +1,3 @@
-# advanced-e-learning-bvwe
-Automated issue comment bot repository
+# Advanced E Learning Bvwe
+
+Automated issue comment bot repository.
